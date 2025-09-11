@@ -1,0 +1,109 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[ignoreheadfoot, top=1.4cm, bottom=1.4cm, left=1.5cm, right=1.5cm, footskip=0.6cm]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx, array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{paracol}
+\usepackage{iftex}
+\usepackage{needspace}
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+\usepackage{charter}
+
+% Settings
+\raggedright
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\pagenumbering{gobble}
+
+% Title formatting
+\titleformat{\section}{\needspace{3\baselineskip}\bfseries\large\scshape}{}{0pt}{}[\titlerule]
+
+% Compact lists + smaller font
+\newenvironment{highlights}{
+\begin{itemize}[topsep=0.05cm, itemsep=0pt, leftmargin=10pt, label=--]}{\end{itemize}}
+
+\renewcommand{\baselinestretch}{0.95}
+\small
+
+% Header
+\begin{document}
+\begin{center}
+    {\LARGE \textbf{V Prajwal}} \\[2pt]
+    \small Bengaluru, Karnataka, India \;|\; 
+    \href{mailto:prajwalv77leo@gmail.com}{prajwalv77leo@gmail.com} \;|\; 
+    +91 9611587595 \;|\;
+    \href{https://www.linkedin.com/in/v-prajwal-372b3a21b/}{LinkedIn} \;|\; 
+    \href{https://x.com/Rick_Scientist_}{GitHub}
+\end{center}
+
+\vspace{0.2cm}
+
+% Skills
+\section{Technical Skills}
+\textbf{Languages:} Python, Java, SQL \\
+\textbf{Frameworks \& Libraries:} Django, Pandas, HuggingFace Transformers \\
+\textbf{Cloud Platforms:} Google Cloud, Vertex AI \\
+\textbf{Tools:} VS Code, Jupyter Notebook, Streamlit, LM Studio, Cursor \\
+\textbf{Databases:} PostgreSQL, MySQL \\
+\textbf{Datasets:} Kaggle, CulturaX, Synthetic \\
+\textbf{Other Skills:} Leadership, Project Management, Team Collaboration, Communication
+
+% Experience
+\section{Professional Experience}
+
+\textbf{AI Engineer}, V2Soft — Bengaluru, India \hfill Jun 2024 – Jun 2025  
+\begin{highlights}
+    \item Built AI video query system on Google Cloud \& Vertex AI.
+    \item Led backend with Django, improving scalability and speed by 20\%.
+\end{highlights}
+
+\textbf{AI Intern}, V2Soft — Bengaluru, India \hfill Sep 2023 – Dec 2023  
+\begin{highlights}
+    \item Fine-tuned LLMs with domain datasets for contextual accuracy.
+    \item Integrated APIs with LLM systems, improving precision by 15\%.
+\end{highlights}
+
+\textbf{Full Stack Intern}, Zetacoding — Bengaluru, India \hfill Aug 2023 – Sep 2023  
+\begin{highlights}
+    \item Worked on Java Spring Boot applications and internal tools.
+\end{highlights}
+
+% Projects
+\section{Projects}
+
+\textbf{Kannada Gen AI for Farmers [IISc Bangalore]} — Kannada chatbot for sustainable agriculture, funded by Karnataka Govt.  
+
+\textbf{Transformer (ChatGPT) from Scratch — PyTorch} — Implemented transformer architecture in PyTorch for text generation and comprehension.  
+
+\textbf{Next Gen Research Using LLMs} — Built tool integrating LLMs with web scraping to summarize academic content with Streamlit frontend.  
+
+\textbf{AI Video Query System} — Developed text-to-video search with frame retrieval using Google Cloud and Vertex AI.  
+
+% Education
+\section{Education}
+\textbf{B.E. in Computer Science}, NIE Mysuru \hfill 2020 – 2024  
+\textbf{Sadvidya Composite PU College}, Mysore \hfill 2018 – 2020  
+
+% Certifications
+\section{Certifications}
+-- Machine Learning — Stanford (Coursera, Andrew Ng) \\
+-- Deep Learning Specialization — deeplearning.ai (Coursera)
+
+% Achievements
+\section{Key Achievements}
+-- Received \textbf{state government funding (IISc Bangalore)} for AI project supporting rural communities. \\
+-- Deployed real-time AI tools for video \& text data. \\
+-- Completed globally recognized ML \& DL certifications.
+
+\end{document}
