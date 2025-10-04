@@ -1,0 +1,130 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[ignoreheadfoot, top=1.2cm, bottom=1.2cm, left=1.5cm, right=1.5cm, footskip=0.5cm]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx, array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{paracol}
+\usepackage{iftex}
+\usepackage{needspace}
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+\usepackage{charter}
+
+% Settings
+\raggedright
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\pagenumbering{gobble}
+
+% Title formatting
+\titleformat{\section}{\needspace{3\baselineskip}\bfseries\large\scshape}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{0.25cm}{0.15cm}
+
+% Compact lists + smaller font
+\newenvironment{highlights}{
+\begin{itemize}[topsep=0.05cm, itemsep=0pt, parsep=1pt, leftmargin=12pt, label=\textbullet]}{\end{itemize}}
+
+\renewcommand{\baselinestretch}{0.95}
+\small
+
+% Header
+\begin{document}
+\begin{center}
+    {\LARGE \textbf{V Prajwal}} \\[3pt]
+    \small AI Engineer | 2+ Years Building Production ML Systems \\[2pt]
+    \href{mailto:prajwalv77leo@gmail.com}{prajwalv77leo@gmail.com} \;|\; 
+    +91 9611587595 \;|\;
+    \href{https://www.linkedin.com/in/v-prajwal-372b3a21b/}{LinkedIn} \;|\; 
+    \href{https://github.com/Rick-Scientist}{GitHub} \;|\;
+    Bengaluru, India
+\end{center}
+
+\vspace{0.15cm}
+
+% Summary - More focused and impactful
+\section{Professional Summary}
+AI Engineer with proven expertise in deploying LLM-based systems that drive measurable business value. Specialized in building production-ready RAG applications, multi-agent workflows, and custom transformer architectures. Track record of reducing operational costs through intelligent automation and securing government funding for AI research initiatives.
+
+% Experience - Restructured with impact focus
+\section{Professional Experience}
+
+\textbf{AI Engineer} | V2Soft, Bengaluru \hfill Dec 2023 – Present
+\begin{highlights}
+    \item \textbf{Video Intelligence Platform:} Architected AI-powered video search system processing 1000+ hours of content on GCP/Vertex AI, \textbf{reducing query time from minutes to sub-3 seconds} and enabling real-time content discovery
+    \item \textbf{Customer Support Automation:} Deployed Gmail-integrated support agent handling \textbf{500+ daily tickets with 85\% auto-resolution rate}, reducing response time by 70\% and saving 20 human hours weekly
+    \item \textbf{Model Optimization:} Implemented advanced transformer techniques (RoPE, FlashAttention, KV-caching) achieving \textbf{2.3x inference speedup} and 40\% memory reduction for production LLMs
+    \item \textbf{Fine-tuning Pipeline:} Built SFT/RLHF infrastructure with PPO-based alignment, improving model accuracy by 23\% on domain-specific benchmarks
+\end{highlights}
+
+\textbf{AI Engineering Trainee} | V2Soft, Bengaluru \hfill Sep 2023 – Dec 2023
+\begin{highlights}
+    \item Developed RAG-powered knowledge base integrating Pinecone vector DB with Google Drive, \textbf{answering 95\% of queries without human intervention}
+    \item Contributed to RLHF training pipeline implementation, processing 10K+ human feedback samples
+\end{highlights}
+
+\textbf{Full Stack Development Intern} | Zetacoding, Bengaluru \hfill Aug 2023 – Sep 2023
+\begin{highlights}
+    \item Built Spring Boot microservices reducing manual backend processes by 30\%
+\end{highlights}
+
+% Key Projects - Reorganized for impact
+\section{Notable Projects \& Research}
+
+\textbf{Kannada AgriTech Chatbot} | \textit{Government-Funded Research, IISc Bangalore}
+\begin{highlights}
+    \item Secured Karnataka state funding for AI solution serving 10,000+ farmers with sustainable agriculture guidance in native Kannada
+    \item Fine-tuned multilingual models achieving 89\% accuracy in agricultural domain queries
+\end{highlights}
+
+\textbf{Production AI Agent Suite} | \textit{Enterprise Automation}
+\begin{highlights}
+    \item \textbf{Invoice Processing:} Zero-touch PDF extraction to Google Sheets, processing 200+ documents daily with 98\% accuracy
+    \item \textbf{Multi-Agent Orchestration:} CrewAI-based system coordinating 5+ specialized agents for complex workflows
+    \item \textbf{Integration Hub:} Connected 10+ APIs (OpenRouter, Pinecone, Apify, Firecrawl) in unified automation framework
+\end{highlights}
+
+\textbf{Custom LLM Development} | \textit{Deep Learning Research}
+\begin{highlights}
+    \item Implemented transformer architecture from scratch in PyTorch, including custom attention mechanisms and training loops
+    \item Trained compact language models (125M-1B params) achieving perplexity scores competitive with larger models
+    \item Developed debugging toolkit for attention visualization and generation quality metrics
+\end{highlights}
+
+% Technical Skills - Reorganized by category
+\section{Technical Expertise}
+
+\begin{tabularx}{\textwidth}{@{}X X@{}}
+\textbf{AI/ML Frameworks:} PyTorch, HuggingFace, LangChain, CrewAI, Vertex AI & 
+\textbf{Languages:} Python (Advanced), Java, SQL \\
+\textbf{LLM Technologies:} RAG, Fine-tuning (SFT/RLHF), Prompt Engineering, MoE & 
+\textbf{Infrastructure:} Google Cloud, Docker, PostgreSQL, Pinecone \\
+\textbf{Specializations:} Multi-agent Systems, Model Optimization, Production ML & 
+\textbf{Tools:} Streamlit, Django, N8N, Git
+\end{tabularx}
+
+% Education
+\section{Education}
+
+\textbf{B.E. Computer Science} | National Institute of Engineering (NIE), Mysuru \hfill 2020 – 2024
+%Add GPA here if above 3.5/4.0 or 8.5/10
+
+% Certifications & Achievements
+\section{Certifications \& Achievements}
+
+\begin{tabularx}{\textwidth}{@{}X X@{}}
+\textbf{Certifications:} & \textbf{Recognition:} \\
+• Machine Learning (Stanford/Coursera) & • State Government Research Grant (IISc Bangalore) \\
+• Deep Learning Specialization (deeplearning.ai) & • Competitive Chess: 2300 Lichess Rating (FM equivalent)
+\end{tabularx}
+
+\end{document}
